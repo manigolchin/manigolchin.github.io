@@ -3,31 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07090d">
   <title>Automated Site Provisioning — Mani Golchin</title>
   <meta name="description" content="Automated website provisioning for applicant onboarding. Forward an email, get a fully configured site.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
     :root {
-      --bg-primary: #0a0a0f;
-      --bg-secondary: #0f1117;
-      --bg-card: #13151d;
-      --border: #1e2130;
-      --text-primary: #e8eaf0;
-      --text-secondary: #8b8fa3;
-      --text-muted: #5a5e72;
+      --bg-primary: #07090d;
+      --bg-secondary: #0b0e14;
+      --bg-card: #10141c;
+      --border: #1f2633;
+      --text-primary: #eceff5;
+      --text-secondary: #a3aabb;
+      --text-muted: #737b8f;
       --accent: #00e676;
       --accent-dim: rgba(0, 230, 118, 0.1);
       --accent-glow: rgba(0, 230, 118, 0.15);
       --accent-secondary: #A855F7;
       --accent-secondary-dim: rgba(168, 85, 247, 0.1);
       --gradient-accent: linear-gradient(135deg, #A855F7, #7C3AED);
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+      --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      --font-mono: 'Geist Mono', 'JetBrains Mono', ui-monospace, monospace;
     }
 
     html { scroll-behavior: smooth; font-size: 16px; }
@@ -279,6 +280,16 @@
     .lang-option.active { color: var(--accent); font-weight: 700; }
     .lang-divider { color: var(--text-muted); font-size: 0.75rem; }
     .nav-right { display: flex; align-items: center; gap: 0.75rem; }
+  
+    /* ===== 2026 refresh: shared look with the homepage ===== */
+    :root { --font-display: 'Bricolage Grotesque', 'Geist', system-ui, sans-serif; }
+    .nav-logo, .hero h1, .section-title { font-family: var(--font-display); }
+    .nav-logo { font-size: 1.25rem; }
+    .hero h1 { font-stretch: 92%; letter-spacing: -0.03em; line-height: 1.02; }
+    .section-title { font-stretch: 92%; letter-spacing: -0.03em; line-height: 1.08; }
+    .nav.scrolled { background: rgba(7, 9, 13, 0.82); }
+    .lang-toggle { border-radius: 999px; font-size: 0.8125rem; padding: 0.42rem 0.85rem; }
+    img { height: auto; }
   </style>
 </head>
 <body>

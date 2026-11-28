@@ -3,34 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07090d">
   <title>KALKU Procurement Platform — Mani Golchin</title>
   <meta name="description" content="Full-stack procurement automation platform for the German construction industry. AI-powered classification, supplier matching, and tender dispatch.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     /* ===== Reset & Base ===== */
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
     :root {
-      --bg-primary: #0a0a0f;
-      --bg-secondary: #0f1117;
-      --bg-card: #13151d;
-      --bg-card-hover: #1a1d28;
-      --border: #1e2130;
-      --border-hover: #2a2e42;
-      --text-primary: #e8eaf0;
-      --text-secondary: #8b8fa3;
-      --text-muted: #5a5e72;
+      --bg-primary: #07090d;
+      --bg-secondary: #0b0e14;
+      --bg-card: #10141c;
+      --bg-card-hover: #151a24;
+      --border: #1f2633;
+      --border-hover: #2f3a4d;
+      --text-primary: #eceff5;
+      --text-secondary: #a3aabb;
+      --text-muted: #737b8f;
       --accent: #00e676;
       --accent-dim: rgba(0, 230, 118, 0.1);
       --accent-glow: rgba(0, 230, 118, 0.15);
       --accent-secondary: #2563eb;
       --accent-secondary-dim: rgba(37, 99, 235, 0.1);
       --gradient-accent: linear-gradient(135deg, #00e676, #00c853);
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+      --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      --font-mono: 'Geist Mono', 'JetBrains Mono', ui-monospace, monospace;
     }
 
     html {
@@ -742,6 +743,16 @@
       .hero-stats { gap: 0.75rem; }
       .pipeline-number { width: 34px; height: 34px; font-size: 0.8125rem; }
     }
+  
+    /* ===== 2026 refresh: shared look with the homepage ===== */
+    :root { --font-display: 'Bricolage Grotesque', 'Geist', system-ui, sans-serif; }
+    .nav-logo, .hero h1, .section-title { font-family: var(--font-display); }
+    .nav-logo { font-size: 1.25rem; }
+    .hero h1 { font-stretch: 92%; letter-spacing: -0.03em; line-height: 1.02; }
+    .section-title { font-stretch: 92%; letter-spacing: -0.03em; line-height: 1.08; }
+    .nav.scrolled { background: rgba(7, 9, 13, 0.82); }
+    .lang-toggle { border-radius: 999px; font-size: 0.8125rem; padding: 0.42rem 0.85rem; }
+    img { height: auto; }
   </style>
 </head>
 <body>
